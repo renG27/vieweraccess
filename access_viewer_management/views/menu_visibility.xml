@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="sale.sale_menu_root" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_sales_viewer'))]"/>
+        </record>
+
+        <record id="stock.menu_stock_root" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_stock_viewer'))]"/>
+        </record>
+
+        <record id="account.menu_finance" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_account_viewer'))]"/>
+        </record>
+
+        <record id="mrp.menu_mrp_root" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_mrp_viewer'))]"/>
+        </record>
+
+        <record id="purchase.menu_purchase_root" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_purchase_viewer'))]"/>
+        </record>
+        
+        <record id="purchase_request.parent_menu_purchase_request" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_purchase_request_viewer'))]"/>
+        </record>
+
+        <record id="purchase_request.menu_purchase_request" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_purchase_request_viewer'))]"/>
+        </record>
+
+        <record id="purchase_request.menu_purchase_request_act" model="ir.ui.menu">
+            <field name="groups_id" eval="[(4, ref('access_viewer_management.group_purchase_request_viewer'))]"/>
+        </record>
+
+    </data>
+</odoo>
